@@ -79,7 +79,7 @@ Real players, one shared Telegram login, achievements and leaderboards.
 | **Yandex Eats** · 2023 | Lead web designer for the whole food division, 14 languages. |
 | **MTS Bank** · 2022 | Senior web designer & developer, special projects. |
 
-**Awards:** Awwwards Site of the Day (Monet 100) · Awwwards Honorable Mention ×3 · Made on Tilda ×18 · Best CSS ×16 · TopDesignKing ×12
+**Awards:** [Awwwards Site of the Day](https://www.awwwards.com/sites/monet-100) (Monet 100, 6 Dec 2026) · Awwwards Honorable Mention ×3 · Made on Tilda ×18 · Best CSS ×16 · TopDesignKing ×12
 
 **Code:** JavaScript · TypeScript · React · Next.js · Three.js / WebGL / GLSL · GSAP · Node · Express · Python · Postgres / Prisma · Playwright · Vite · Vercel · Cloudflare<br>
 **AI:** Claude API · Claude Code · MCP (Framer, Figma, Higgsfield) · agents on Telegram, Notion, Read.ai, Float and Stripe · Kling · Seedance · Nano Banana · GPT Image · CLIP<br>
