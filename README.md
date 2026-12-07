@@ -25,7 +25,7 @@ Six AI specialists in one chat, told as a scroll-driven 3D story: a live product
     <td width="50%" valign="top">
       <a href="https://100yearsmonet.com"><img src="assets/monet-100.gif" alt="100 Years Without Monet"></a>
       <b><a href="https://100yearsmonet.com">Monet 100</a></b><br>
-      An immersive WebGL tribute to Claude Monet: a walk through his garden and paintings, 100 years on.
+      A WebGL 3D gallery for the 100th anniversary of Monet's death. Awwwards Site of the Day, 6 December 2026. The <a href="https://github.com/Egaliy/monet-100">Blender Python pipeline</a> is open.
     </td>
     <td width="50%" valign="top">
       <a href="https://akai-ito-kappa.vercel.app"><img src="assets/akai-ito.gif" alt="Akai Ito"></a>
