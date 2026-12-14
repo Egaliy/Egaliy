@@ -49,6 +49,12 @@ Six AI specialists in one chat, told as a scroll-driven 3D story: a live product
   </tr>
 </table>
 
+### Open-source tools
+
+[site-qa](https://github.com/Egaliy/site-qa) is a Playwright-based Claude Code skill I built to review websites before launch. It checks layouts, buttons and form behaviour, then puts the findings and screenshots in a portable HTML report. The local demo includes a deliberately broken shop. [How I tested it](https://egor.digital/blog/testing-a-website-qa-skill/).
+
+[behance-case](https://github.com/Egaliy/behance-case) records a website once and builds a Behance project, a video and a launch kit from it. [How I built it](https://egor.digital/blog/behance-case-skill/).
+
 ### Games I build after hours
 
 Real players, one shared Telegram login, achievements and leaderboards.
