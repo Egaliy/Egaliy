@@ -1,7 +1,9 @@
 # Egor Galiy
 
-**Design engineer — WebGL, 3D and interactive web.**
+**Design engineer in Belgrade.** Interactive websites with Three.js and WebGL, AI-assisted prototyping and tools for design teams.
 I design, code and ship the whole thing myself.
+
+**Monet 100**, Awwwards Site of the Day (6 Dec 2026): [live site](https://100yearsmonet.com) · [code](https://github.com/Egaliy/monet-100) · [case study](https://egor.digital/work/monet-100/) · [award](https://www.awwwards.com/sites/monet-100). Concept, 3D, design and front-end by me, published with the studio [übernatural](https://ubernatural.io/).
 
 
 Now at [Ubernatural](https://ubernatural.io/), where I also run the product side of [onfly](https://onfly.design/): immersive websites in days, not months.
@@ -18,7 +20,7 @@ A landing page that opens as a Figma file: a generic AI-made hero gets redesigne
 
 <a href="https://plural.tools/"><img src="assets/plural.gif" alt="Plural"></a>
 <b><a href="https://plural.tools/">Plural</a></b><br>
-Six AI specialists in one chat, told as a scroll-driven 3D story: a live product window that never stops working, a ring of characters you spin by scrolling, and a finale crew you can grab and throw. Three.js, Lighthouse 100 on mobile and desktop.
+Six AI specialists in one chat, told as a scroll-driven 3D story: a live product window that never stops working, a ring of characters you spin by scrolling, and a finale crew you can grab and throw. Three.js.
 
 <table>
   <tr>
