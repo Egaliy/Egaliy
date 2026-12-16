@@ -30,8 +30,8 @@ Six AI specialists in one chat, told as a scroll-driven 3D story: a live product
       A WebGL 3D gallery for the 100th anniversary of Monet's death. Awwwards Site of the Day, 6 December 2026. The <a href="https://github.com/Egaliy/monet-100">Blender Python pipeline</a> is open.
     </td>
     <td width="50%" valign="top">
-      <a href="https://akai-ito-kappa.vercel.app"><img src="assets/akai-ito.gif" alt="Akai Ito"></a>
-      <b><a href="https://akai-ito-kappa.vercel.app">Akai Ito</a></b><br>
+      <a href="https://akaiito.ai/"><img src="assets/akai-ito.gif" alt="Akai Ito"></a>
+      <b><a href="https://akaiito.ai/">Akai Ito</a></b><br>
       Concept for an AI dating product: your digital twin goes on millions of first dates, you go on one.
     </td>
   </tr>
@@ -83,11 +83,11 @@ Real players, one shared Telegram login, achievements and leaderboards.
 
 | | |
 |---|---|
-| **Ubernatural + onfly** · 2025–now | Design engineer & product owner of onfly. ~50 one-day launches, an Awwwards Site of the Day and three Honorable Mentions. |
+| **Ubernatural + onfly** · 2025–now | Design engineer & product owner of onfly. ~50 one-day launches, an Awwwards Site of the Day (Monet 100) and an Honorable Mention (Akai Ito). |
 | **Yandex Eats** · 2023 | Lead web designer for the whole food division, 14 languages. |
 | **MTS Bank** · 2022 | Senior web designer & developer, special projects. |
 
-**Awards:** [Awwwards Site of the Day](https://www.awwwards.com/sites/monet-100) (Monet 100, 6 Dec 2026) · Awwwards Honorable Mention ×3 · Made on Tilda ×18 · Best CSS ×16 · TopDesignKing ×12
+**Awards:** [Awwwards Site of the Day](https://www.awwwards.com/sites/monet-100) (Monet 100, 6 Dec 2026) · [Awwwards Honorable Mention](https://www.awwwards.com/sites/akai-ito) (Akai Ito, 13 Nov 2026) · Made on Tilda ×18 · Best CSS ×16 · TopDesignKing ×12
 
 **Code:** JavaScript · TypeScript · React · Next.js · Three.js / WebGL / GLSL · GSAP · Node · Express · Python · Postgres / Prisma · Playwright · Vite · Vercel · Cloudflare<br>
 **AI:** Claude API · Claude Code · MCP (Framer, Figma, Higgsfield) · agents on Telegram, Notion, Read.ai, Float and Stripe · Kling · Seedance · Nano Banana · GPT Image · CLIP<br>
